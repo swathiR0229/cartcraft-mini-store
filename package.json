@@ -1,0 +1,16 @@
+{
+  "name": "project2-ecommerce-mini-store",
+  "version": "1.0.0",
+  "description": "Freelance-ready e-commerce mini store with cart and checkout API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ecommerce", "nodejs", "portfolio", "freelance"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

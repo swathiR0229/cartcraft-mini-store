@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Landing Page",
+    "price": 99,
+    "category": "Template",
+    "description": "Clean and responsive landing page starter for small businesses.",
+    "image": "https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=900&q=60"
+  },
+  {
+    "id": 2,
+    "name": "Dashboard UI Kit",
+    "price": 149,
+    "category": "UI Kit",
+    "description": "Modern admin dashboard components with cards, tables, and forms.",
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=60"
+  },
+  {
+    "id": 3,
+    "name": "Booking App Boilerplate",
+    "price": 179,
+    "category": "Boilerplate",
+    "description": "Appointment booking flow with reusable frontend and API structure.",
+    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=60"
+  }
+]

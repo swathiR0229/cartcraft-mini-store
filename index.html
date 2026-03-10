@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Store | Swathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Archivo:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <h1>Mini Store Demo</h1>
+      <a href="/orders.html">Recent Orders</a>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section>
+      <h2>Products</h2>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <h2>Checkout</h2>
+      <ul id="cartList" class="cart-list"></ul>
+      <p class="total">Total: $<span id="totalAmount">0</span></p>
+
+      <form id="checkoutForm">
+        <input id="customerName" type="text" placeholder="Customer Name" required>
+        <input id="customerEmail" type="email" placeholder="Customer Email" required>
+        <button type="submit">Place Order</button>
+      </form>
+      <p id="status" class="status" aria-live="polite"></p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
