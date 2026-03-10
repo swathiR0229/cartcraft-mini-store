@@ -29,5 +29,5 @@ Open `http://localhost:3001`.
 - `POST /api/orders`
 - `GET /api/orders`
 
-## Why this helps freelance profile
+## Why this helps my profile
 Shows a full commerce workflow clients frequently ask for: catalog -> cart -> order capture.
